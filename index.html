@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,55 +11,62 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #F7F0E6;
-            color: #49352B;
+            background-color: #F5EFE6;
+            color: #4A3B32;
             text-align: center;
         }
 
         /* Header */
         header {
-            background-color: #795744;
+            background-color: #B89B7A;
             color: white;
-            padding: 25px;
+            padding: 15px;
         }
 
+        header h1 {
+            margin: 10px;
+        }
+
+        /* Navigation Bar */
         nav {
+            background-color: #A88B6A;
             padding: 10px;
-            margin-top: 15px;
         }
 
         nav a {
             color: white;
             text-decoration: none;
             padding: 10px;
+            display: inline-block;
         }
 
         nav a:hover {
-            background-color: #D8B8B8;
-            color: #49352B;
+            background-color: #E6D5C3;
+            color: #4A3B32;
         }
 
         /* Sections */
         section {
             margin: 20px;
-            padding: 20px;
+            padding: 15px;
         }
 
         h2 {
-            color: #795744;
+            color: #8B6F52;
         }
 
         /* Profile Picture */
         .profile-picture {
             width: 200px;
-            height: 200px;
+            height: 300px;
             border-radius: 50%;
-            border: 3px solid #D8B8B8;
+            border: 3px solid #CBB49A;
             object-fit: cover;
         }
 
+        /* Horizontal Line */
         hr {
-            border: 1px solid #D8B8B8;
+            border: 1px solid #CBB49A;
         }
 
         /* Skills Table */
@@ -69,54 +77,108 @@
         }
 
         th {
-            background-color: #795744;
+            background-color: #A88B6A;
             color: white;
         }
 
         th, td {
-            border: 1px solid #795744;
+            border: 1px solid #B89B7A;
             padding: 10px;
         }
 
         tr:nth-child(even) {
-            background-color: #EAD8D2;
+            background-color: #E8DCCB;
         }
 
         tr:nth-child(odd) {
-            background-color: white;
+            background-color: #FFFDF9;
         }
 
-        /* Project Cards */
+        /* Projects */
         .project {
-            background-color: white;
+            background-color: #FFFDF9;
+            color: #4A3B32;
             width: 50%;
             margin: 15px auto;
-            padding: 20px;
-            border: 1px solid #D8B8B8;
-            border-radius: 8px;
-        }
-
-        .project a, #contact a {
-            color: #795744;
-        }
-
-        /* Back to Top */
-        .back-to-top {
-            position: fixed;
-            bottom: 10px;
-            right: 10px;
-            background-color: #795744;
-            color: white;
             padding: 10px;
-            text-decoration: none;
+            border: 1px solid #CBB49A;
+        }
+
+        /* Contact Form */
+        .contact-table {
+            width: 50%;
+            margin: auto;
+        }
+
+        .contact-table td {
+            padding: 8px;
+        }
+
+        input, textarea {
+            padding: 8px;
+            border: 1px solid #B89B7A;
+            background-color: #FFFDF9;
+            color: #4A3B32;
+            width: 90%;
+        }
+
+        textarea {
+            height: 50px;
+        }
+
+        /* Button */
+        button {
+            background-color: #8B6F52;
+            color: white;
+            padding: 10px 20px;
+            border: none;
             border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #D6BFA5;
+            color: #4A3B32;
         }
 
         /* Footer */
         footer {
-            background-color: #795744;
+            background-color: #A88B6A;
             color: white;
             padding: 10px;
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background-color: #8B6F52;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        .back-to-top:hover {
+            background-color: #D6BFA5;
+            color: #4A3B32;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            table, .project, .contact-table {
+                width: 90%;
+            }
+
+            section {
+                margin: 10px;
+                padding: 10px;
+            }
+
+            .profile-picture {
+                max-width: 180px;
+                height: 250px;
+            }
         }
     </style>
 </head>
@@ -125,9 +187,7 @@
 
     <!-- Header and Navigation -->
     <header>
-        <h1>Harsh Verma</h1>
-        <p>B.Tech Computer Science and Engineering (AI/ML)</p>
-        <p>K.R. Mangalam University | Batch 2026–2030</p>
+        <h1>Harsh Verma's Portfolio</h1>
 
         <nav>
             <a href="#about">About</a>
@@ -141,22 +201,21 @@
     <section id="about">
         <h2>About Me</h2>
 
-        <img src="https://lh3.googleusercontent.com/d/1MkkK3-VqLUmOhBJvvoHm3XX9NmbYLn2I"
-             alt="Profile picture"
+        <img src="https://lh3.googleusercontent.com/d/1c15nUYh2WTpKjXT9VG6rI1dhjeppUIlP"
+             alt="Harsh Verma's Profile Picture"
              class="profile-picture">
 
         <p>
-            I am currently pursuing my B.Tech in Computer Science
-            and Engineering with a specialization in Artificial
-            Intelligence and Machine Learning at K.R. Mangalam
-            University. I am a curious learner who enjoys exploring
-            technology, programming, and problem-solving. I have
-            worked with Python and SQL and am continuously learning
-            new concepts and building my skills through practical
-            projects. Beyond technology, I am a Formula 1 enthusiast
-            and enjoy following the sport in my free time. I am
-            excited to explore AI and technology further and grow
-            as a developer.
+            Hello! I'm Harsh Verma, a passionate and enthusiastic BTech CSE
+            student who loves exploring new technologies and learning new
+            skills. I am continuously working on improving my knowledge of
+            programming, web development, and software engineering. I enjoy
+            learning new things, solving problems, and taking on challenges
+            that help me grow. Apart from academics, I have a keen interest
+            in playing cricket, which teaches me teamwork, discipline, and
+            sportsmanship. My goal is to become a skilled software engineer
+            and build innovative solutions through continuous learning and
+            hard work.
         </p>
     </section>
 
@@ -185,19 +244,11 @@
             </tr>
             <tr>
                 <td>Python</td>
-                <td>Learning / Practising</td>
+                <td>Learning/Practising</td>
             </tr>
             <tr>
                 <td>SQL</td>
-                <td>Learning / Practising</td>
-            </tr>
-            <tr>
-                <td>Linux and Bash</td>
-                <td>Learning / Practising</td>
-            </tr>
-            <tr>
-                <td>Git and GitHub</td>
-                <td>Learning / Practising</td>
+                <td>Learning/Practising</td>
             </tr>
         </table>
     </section>
@@ -209,32 +260,13 @@
         <h2>My Projects</h2>
 
         <div class="project">
-            <h3>DeveloperPortfolio</h3>
-            <p>
-                My personal developer portfolio showcasing my
-                technical skills, Linux commands, Bash scripting,
-                GitHub workflows, REST API interaction and
-                semester-wise learning roadmap.
-            </p>
-
-            <a href="https://github.com/harshverma007-cyber/developer-portfolio"
-               target="_blank">
-                View DeveloperPortfolio on GitHub
-            </a>
+            <h3>Project 1</h3>
+            <p>A simple HTML and CSS webpage.</p>
         </div>
 
         <div class="project">
-            <h3>Personal Diary Management System</h3>
-            <p>
-                A Python-based diary management system integrated
-                with SQL connectivity to store and manage personal
-                diary entries.
-            </p>
-
-            <a href="https://github.com/harshverma007-cyber/Personal-Diary-Management-System"
-               target="_blank">
-                View Project on GitHub
-            </a>
+            <h3>Project 2</h3>
+            <p>Personal Diary Management System using Python and SQL.</p>
         </div>
     </section>
 
@@ -244,28 +276,55 @@
     <section id="contact">
         <h2>Contact Me</h2>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/harshverma007-cyber"
-               target="_blank">
-                Visit My GitHub
-            </a>
-        </p>
+        <form>
+            <table class="contact-table">
+                <tr>
+                    <td>
+                        <label for="name">Name:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+                    </td>
+                </tr>
 
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/harash-verma-74a704431"
-               target="_blank">
-                Visit My LinkedIn
-            </a>
-        </p>
+                <tr>
+                    <td>
+                        <label for="email">Email:</label>
+                    </td>
+                    <td>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="message">Message:</label>
+                    </td>
+                    <td>
+                        <textarea id="message" name="message"
+                                  placeholder="Write your message"
+                                  required></textarea>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <button type="submit">Send</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
     </section>
 
-    <a href="#top" class="back-to-top">↑ Back to Top</a>
-
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Harsh Verma | Personal Portfolio</p>
+        <p>Harsh Verma | My Portfolio</p>
     </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top">↑ Back to Top</a>
 
 </body>
 </html>
